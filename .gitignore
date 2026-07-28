@@ -5,3 +5,6 @@ dist
 *.local
 .env
 .env.*
+public/books
+public/covers
+public/books-manifest.json
